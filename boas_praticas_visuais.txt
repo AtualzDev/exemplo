@@ -1,0 +1,64 @@
+=========================================================
+BOAS PRATICAIS VISUAIS E DESIGN SYSTEM - IM ESQUADRIAS
+=========================================================
+
+Com base no layout premium da IM Esquadrias, devem ser seguidas estas diretrizes visuais e arquiteturais para um design coeso e 100% responsivo (usando Nuxt 3 e Tailwind CSS v4).
+
+1. PALETA DE CORES (COLOR PALETTE)
+O design utiliza um tema escuro sofisticado (Dark Mode nativo) com tons de azul-ardosia (slate) e muito contraste.
+
+- Fundo Principal (Background): Tom de ardosia escuro/azulado.
+  * Sugestao Tailwind: bg-slate-900 (ou #1e293b).
+  
+- Fundo Secundario (Cards): Tons de ardosia mais escuros (para estatisticas) ou um Slate bem claro/branco (para servicos).
+  * Cards Claros: bg-slate-50 ou bg-white para constraste.
+  * Cards Escuros: bg-slate-800.
+
+- Texto Principal: Branco (text-white) sobre fundos escuros. 
+  * Sobre fundos claros (dentro dos cards brancos): Cinza muito escuro (text-slate-900).
+
+- Texto Secundario/Descricoes: Cinza medio.
+  * Sugestao: text-slate-400 ou text-slate-500.
+
+- Acentos e Botoes:
+  * Icones: Acentos em azul claro/ciano.
+  * WhatsApp CTA: Verde (bg-green-500).
+  * Acoes secundarias: Botoes vazados (Outline) com borda branca.
+
+2. TIPOGRAFIA (TYPOGRAPHY)
+Fonte Sans-Serif moderna, limpa e com boa legibilidade.
+- Familia de Fontes: Inter, Manrope ou Outfit.
+- Hierarquia:
+  * H1 (Hero): Extragrande (text-5xl ou text-6xl), peso font-extrabold e leading-tight.
+  * H2 (Secoes): Grande (text-3xl ou text-4xl) e font-bold.
+  * Corpo: text-base ou text-lg com leading-relaxed.
+
+3. ESTRUTURA E LAYOUT (LAYOUT & PADDING)
+- Containers Maximos: max-w-7xl mx-auto px-4 sm:px-6 lg:px-8.
+- Espacamento entre Secoes: Altamente espacado. Usar py-20 ou py-24.
+- Cards (Servicos e Qualidade):
+  * Bordas: Arredondadas macias (rounded-2xl ou rounded-3xl).
+  * Sombra/Profundidade: Nenhuma nos dark cards, e shadow-xl/shadow-lg nos cards de fundo branco.
+
+4. ALINHAMENTO E RESPONSIVIDADE (RESPONSIVE STRATEGY)
+Abordagem Mobile-first rigorosa.
+
+- Navegacao (Navbar):
+  * Mobile: Ocultar links e mostrar menu hamburguer.
+  * Desktop (md: ou lg:): Exibir links e botao "Solicitar Orcamento".
+
+- Hero Section:
+  * Mobile: flex-col, botoes width 100% (w-full).
+  * Desktop: Imagem de fundo gigante com gradiente escurecedor (bg-slate-900/60). Textos grandes e botoes lado a lado.
+
+- Grids (Servicos/Estatisticas):
+  * Mobile: 1 coluna (grid-cols-1).
+  * Tablet (md:): 2 colunas (grid-cols-2).
+  * Desktop (lg:): 4 colunas (grid-cols-4) para maximizar visualizacao lateral.
+
+5. MICRO-INTERACOES (HOVER EFFECTS & GLASSMORPHISM)
+- O menu fixo topo deve ser translucido (bg-slate-900/80 backdrop-blur-md).
+- Cards interativos sobem levemente no hover (hover:-translate-y-1 transition duration-300).
+- Icones ganham leve destaque de opacidade ao interagir.
+
+Essas instrucoes garantem a manutencao da mesma linguagem de marca encontrada no mock-up (fundo liso, fontes arrojadas grandes brancas, icones delimitados e cartoes flutuando).
